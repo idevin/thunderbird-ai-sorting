@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="thunderbird-ai-sorting header" width="100%"></p>
+
 # ai-sorting-and-answering
 
 A Thunderbird 128+ MailExtension (Manifest V3). Mail from a service is filed into a folder of that name under the inbox. Mail from a person stays in the inbox. ChatGPT or Gemini is used when the rules cannot name the sender, and when you ask for a thread summary or a reply draft.
